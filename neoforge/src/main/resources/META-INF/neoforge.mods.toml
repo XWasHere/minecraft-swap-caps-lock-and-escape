@@ -10,6 +10,8 @@ displayName = "Swap Caps Lock and Escape"
 authors = "XWASHERE"
 description = '''
 A setting for the most sophisticated of Minecraft's playerbase.
+
+https://github.com/XWasHere/minecraft-swap-caps-lock-and-escape
 '''
 logoFile = "icon.png"
 

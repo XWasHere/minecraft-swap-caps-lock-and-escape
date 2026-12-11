@@ -6,8 +6,8 @@
   "description": "A mod for the most sophisticated of Minecraft's playerbase.",
   "authors": [ "XWASHERE" ],
   "contact": {
-    "homepage": "https://fabricmc.net/",
-    "sources": "https://github.com/FabricMC/fabric-example-mod"
+    "homepage": "https://modrinth.com/mod/swap-caps-lock-and-escape/",
+    "sources": "https://github.com/XWasHere/minecraft-swap-caps-lock-and-escape/"
   },
   "license": "LGPLv3",
   "icon": "icon.png",
