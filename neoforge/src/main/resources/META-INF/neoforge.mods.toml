@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+#issueTrackerURL = ""
+license = "LGPLv3"
+
+[[mods]]
+modId = "swap-caps-lock-and-escape"
+version = "${version}"
+displayName = "Swap Caps Lock and Escape"
+authors = "XWASHERE"
+description = '''
+A setting for the most sophisticated of Minecraft's playerbase.
+'''
+logoFile = "icon.png"
+
+[[dependencies.swap-caps-lock-and-escape]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.swap-caps-lock-and-escape]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.swap-caps-lock-and-escape]]
+modId = "architectury"
+type = "required"
+versionRange = "[22.0.3,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "swap-caps-lock-and-escape.mixins.json"

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "org.xutils.capslock.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "client": [
+    "ControlsScreenMixin",
+    "KeyEventMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
